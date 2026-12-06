@@ -35,6 +35,11 @@ export default function RootLayout({
         >
           {children}
         </ThemeProvider>
+        <script
+  dangerouslySetInnerHTML={{
+    __html: `if ('serviceWorker' in navigator) { navigator.serviceWorker.register('/sw.js'); }`,
+  }}
+/>
       </body>
     </html>
   );
